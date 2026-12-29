@@ -1,0 +1,29 @@
+# Virtual environments & local package caches
+.venv/
+.pydeps/
+offline_wheels/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Databases, backups & runtime data (never commit financial data)
+*.db
+*.db-wal
+*.db-shm
+*.partial
+*.sqlite
+*.sqlite3
+Data/
+Backup/
+Exports/
+Logs/
+
+# Archives & OS/IDE metadata
+*.tar.gz
+*.zip
+.DS_Store
+.vscode/
+.idea/
